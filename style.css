@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.calculator {
+    width: 320px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.display-container {
+    background: #c0392b;
+    border-radius: 12px;
+    padding: 18px 16px;
+    margin-bottom: 16px;
+    min-height: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.expression {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.85rem;
+    min-height: 1.2em;
+    width: 100%;
+    text-align: right;
+    margin-bottom: 4px;
+    word-break: break-all;
+}
+
+.display {
+    color: #ffffff;
+    font-size: 2.1rem;
+    font-weight: 600;
+    width: 100%;
+    text-align: right;
+    word-break: break-all;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    height: 52px;
+    font-size: 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.15s;
+    user-select: none;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Red buttons */
+.fn, .op, .ctrl {
+    background: #e74c3c;
+    color: white;
+}
+
+.fn:hover, .op:hover, .ctrl:hover {
+    background: #c0392b;
+}
+
+/* White number buttons */
+.num {
+    background: #ffffff;
+    color: #e74c3c;
+    border: 2px solid #e74c3c;
+}
+
+.num:hover {
+    background: #fff5f5;
+}
+
+/* Zero button */
+.num.zero {
+    grid-column: span 1;
+}
+
+/* Equals full width */
+.eq {
+    background: #e74c3c;
+    color: white;
+    font-size: 1.6rem;
+    grid-column: span 4;
+    height: 52px;
+}
+
+.eq:hover {
+    background: #c0392b;
+}
+
+/* Mode toggle */
+.mode-toggle {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+    justify-content: center;
+}
+
+.mode-toggle button {
+    height: 34px;
+    width: 70px;
+    font-size: 0.85rem;
+    background: #ffffff;
+    color: #e74c3c;
+    border: 2px solid #e74c3c;
+    border-radius: 8px;
+}
+
+.mode-toggle button.active {
+    background: #e74c3c;
+    color: white;
+}
